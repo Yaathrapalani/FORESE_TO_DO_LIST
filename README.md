@@ -5,7 +5,6 @@ A small MERN to-do list. Add, edit, complete and remove tasks. Set priorities an
 ## Run it
 
 You need Node.js and MongoDB. Create `backend/.env`:
-```bash
 
 CREATE
 <img width="1904" height="903" alt="image" src="https://github.com/user-attachments/assets/d9873e9a-02e6-406d-9d3a-839c089b2af3" />
@@ -25,7 +24,6 @@ UPDATE
 <img width="1898" height="930" alt="image" src="https://github.com/user-attachments/assets/9b3f61e5-a4ee-4d2d-ab9b-d37e9ec2ecf6" />
 
 
-```
 ```env
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
